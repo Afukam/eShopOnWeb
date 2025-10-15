@@ -1,15 +1,18 @@
 name: eShopOnWeb Build and Test
 
 #Triggers (uncomment line below to use it)
-#on: [push, workflow_dispatch]
+on: workflow_dispatch
 
-#Environment variables https://docs.github.com/en/actions/learn-github-actions/environment-variables
+
+
+ RESOURCE-GROUP: rg-eshoponweb-westeurope
+
 env:
   RESOURCE-GROUP: rg-eshoponweb-NAME
   LOCATION: westeurope
   TEMPLATE-FILE: infra/webapp.bicep
-  SUBSCRIPTION-ID: YOUR-SUBS-ID
-  WEBAPP-NAME: eshoponweb-webapp-NAME
+  SUBSCRIPTION-ID: 32c772ec-a90d-49eb-9477-9d03034862f8
+  WEBAPP-NAME: devops-webapp-westeurope-1277218373
 
 
 jobs:
